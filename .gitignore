@@ -1,0 +1,13 @@
+# Original raw datasets
+data/api_data_aadhar_enrolment_0_500000.csv
+data/api_data_aadhar_enrolment_500000_1000000.csv
+data/api_data_aadhar_enrolment_1000000_1006029.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# VS Code settings
+.vscode/
